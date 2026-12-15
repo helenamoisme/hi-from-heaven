@@ -8,7 +8,7 @@ Project blog post: https://helenamoisme.github.io/hi-from-heaven/
 
 ## Design goals
 
-Inspired by the Day of the Dead and *Coco*, I wanted a small gravestone that feels like a place to visit someone you miss. Reach toward it and a grandfather greets you with a different everyday gesture each time.
+I wanted to make a gravestone that says hi back. When you reach toward it, a grandfather appears on the screen and waves, nods, or sips his tea. Each visit shows something different, because the little everyday habits are what we remember most about the people we miss.
 
 ## Materials
 
