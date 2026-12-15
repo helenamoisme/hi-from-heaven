@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
 <!-- Created with Fritzing (http://www.fritzing.org/) -->
-<svg xmlns:svg='http://www.w3.org/2000/svg' xmlns='http://www.w3.org/2000/svg' version='1.2' baseProfile='tiny' x='0in' y='0in' width='3.28715in' height='2.59475in' viewBox='0 0 3287.15 2594.75' >
+<svg xmlns:svg='http://www.w3.org/2000/svg' xmlns='http://www.w3.org/2000/svg' version='1.2' baseProfile='tiny' x='0in' y='0in' width='3.28715in' height='2.59475in' viewBox='0 0 3287.15 2594.75' ><rect x='0' y='0' width='3287.15' height='2594.75' fill='#ffffff'/>
 <g partID='1010'><g transform='translate(1711.11,0)' ><g transform="matrix(1, 0, 0, 1, -803.125, -2485.07)">
 <g id="breadboard">
 <rect x="1518.81" fill="#8c8c8c" width="30" style="stroke-miterlimit:4;stroke-dasharray:none" height="250" id="connector1pin" y="3257.54" fill-opacity="1" stroke-width="0"/>

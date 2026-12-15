@@ -8,10 +8,7 @@ Project blog post: https://helenamoisme.github.io/hi-from-heaven/
 
 ## Design goals
 
-- **A place to visit someone.** Inspired by the Day of the Dead in Guanajuato and the movie *Coco*, the gravestone should feel like a small place where you can drop in on a loved one.
-- **Ordinary gestures.** The grandfather does small everyday things, because small habits are often what we remember most about family.
-- **A hand-sized interaction.** The piece sits on a desk, so reaching toward it (about 10 cm from the sensor) wakes the screen instead of walking up to it.
-- **A different visit each time.** Each time the screen wakes, it plays a random one of five short clips. When the screen goes dark, there is a pause before the next visit.
+Last month I watched a lot of travel vlogs about the Day of the Dead in Guanajuato, Mexico, a city I have visited and loved. They reminded me of my favorite movie, *Coco*, and of how we stay close to family members who have died through small things: a song they loved, an old photo, a story told again to someone younger. I wanted to make a gravestone that feels like a place where you can visit someone. It is small enough to sit on a desk, so instead of walking up to it, you reach toward it. When your hand comes within about 10 cm, a fictional grandfather appears on the screen and smiles, waves, nods, sips his tea, or looks up from an old photograph. I chose these ordinary gestures because small habits are often what I remember most vividly about family. Each visit plays a different clip, and when the screen goes dark there is a pause before the next visit.
 
 ## Materials
 
