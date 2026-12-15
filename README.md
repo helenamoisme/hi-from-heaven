@@ -28,7 +28,7 @@ Editable Fritzing file: [`assets/hi-from-heaven-circuit.fzz`](assets/hi-from-hea
 
 1. 3D print the two STL files in [`enclosure/`](enclosure/).
 2. Wire the HC-SR04 to the TTGO as shown in the Fritzing diagram.
-3. In the Arduino IDE, install the ESP32 boards plus the **TFT_eSPI** and **TJpg_Decoder** libraries, then upload [`firmware/HiFromHeavenVideo/`](firmware/HiFromHeavenVideo/).
+3. In the Arduino IDE, install the ESP32 boards plus the **TFT_eSPI** and **TJpg_Decoder** libraries. In TFT_eSPI's `User_Setup_Select.h`, enable `Setup25_TTGO_T_Display.h`. Then upload [`firmware/HiFromHeavenVideo/`](firmware/HiFromHeavenVideo/).
 4. Put the board and sensor in the shell and press on the back cover.
 
 ## How the code works
