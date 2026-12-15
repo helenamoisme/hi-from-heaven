@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Hi from Heaven, an interactive gravestone by Helena Mo.">
+  <title>Hi from Heaven · Helena Mo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <nav aria-label="Page navigation">
+      <a href="../">Helena Mo</a>
+      <a href="https://github.com/helenamoisme/hi-from-heaven">GitHub project</a>
+    </nav>
+
+    <header>
+      <h1>Hi from Heaven</h1>
+      <p>An interactive gravestone that lets you spend a few seconds with someone you miss.</p>
+    </header>
+
+    <article>
+      <section id="inspiration">
+        <h2>Where the Idea Came From</h2>
+        <p>Last month, I came across a lot of travel vlogs about the Day of the Dead in Guanajuato, Mexico. I’ve been there before, and I really loved the city. I clicked because I recognized the place, and I kept watching because it made me think about family and death.</p>
+        <p>It reminded me of my favorite movie, <em>Coco</em>. When someone in your family dies, you can still feel close to them in little ways. You might hear a song they loved, or see an old photo and remember a story about them. Someone younger in the family might hear that story for the first time.</p>
+        <div class="two-up inspiration-images">
+          <figure>
+            <img src="assets/inspiration-coco.png" alt="A scene from Coco with a family altar surrounded by marigolds and candles" loading="lazy" width="556" height="310">
+            <figcaption>A family ofrenda in <em>Coco</em>. <a href="https://www.pixar.com/coco">Pixar Animation Studios</a>.</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/inspiration-guanajuato.png" alt="A hillside view of downtown Guanajuato, Mexico" loading="lazy" width="556" height="310">
+            <figcaption>Guanajuato, Mexico. <a href="https://commons.wikimedia.org/wiki/File:Ciudad_de_Guanajuato.JPG">Photo by Ocram16</a>, cropped, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</figcaption>
+          </figure>
+        </div>
+        <p>I wanted the gravestone to feel like a place where you could visit someone. When you bring your hand close, a fictional grandfather appears on a small screen. He might smile, wave, nod, take a sip of tea, or look up from an old photograph. I chose these ordinary gestures because small habits are often what I remember most vividly about family. When the screen goes dark, there’s a pause before the next visit.</p>
+        <p class="references"><a href="https://ich.unesco.org/en/RL/day-of-the-dead-heritage-00054">UNESCO’s page on Day of the Dead</a>.</p>
+      </section>
+
+      <div class="opening" aria-label="Project demonstrations">
+        <figure class="screen">
+          <video controls playsinline preload="metadata" poster="assets/demo-poster.jpg" aria-label="First demonstration of the finished gravestone with original sound">
+            <source src="assets/demo.mp4" type="video/mp4">
+            <a href="assets/demo.mp4">Download the first demonstration</a>
+          </video>
+          <figcaption>Demo 1. Bringing a hand close wakes the display.</figcaption>
+        </figure>
+        <figure class="screen">
+          <video controls playsinline preload="metadata" poster="assets/demo-2-poster.jpg" aria-label="Second demonstration of the finished gravestone with original sound">
+            <source src="assets/demo-2.mp4" type="video/mp4">
+            <a href="assets/demo-2.mp4">Download the second demonstration</a>
+          </video>
+          <figcaption>Demo 2. A different scene plays with each visit.</figcaption>
+          <p class="demo-note">Sorry for recording other ppl's family gossip unpurposely😭</p>
+        </figure>
+      </div>
+
+      <section>
+        <h2>Decisions during the build</h2>
+        <h3>A hand-sized interaction</h3>
+        <p>I originally imagined someone walking up to the gravestone. Once I decided to make it small enough to sit on a desk, reaching toward it made more sense. I used an external ultrasonic sensor and set the trigger distance to about 10 cm. The gesture feels deliberate, and I could test it at the scale of the printed object.</p>
+        <h3 id="enclosure-design">A cover I could take off</h3>
+        <p>I designed the gravestone in two pieces, a front shell and a removable back cover. I imported the ESP32 and ultrasonic distance sensor models into Onshape and used their dimensions to model the openings. I made a rectangular window sized to the ESP32’s display, two round holes for the ultrasonic transducers, and a side opening for the USB cable. The back cover fits into the shell with a press-fit rim, and a fingernail notch lets me pull it off. The two parts fit together without screws.</p>
+        <p>I originally planned to emboss “in memory of” on the front. The lettering on my previous 3D-printed <em>MET Roulette</em> project came out hard to read, so I left the front plain.</p>
+        <figure class="enclosure">
+          <a href="assets/onshape-design.png"><img src="assets/onshape-design.png" alt="Onshape model showing the arched gravestone, display and sensor cutouts, and separate shell and back cover parts" loading="lazy" width="1860" height="1200"></a>
+          <figcaption>The gravestone in Onshape, with the shell and back cover listed as separate parts.</figcaption>
+        </figure>
+        <figure class="cad-video">
+          <video controls playsinline preload="metadata" poster="assets/onshape-enclosure-poster.jpg" aria-label="Onshape recording showing the two-piece gravestone enclosure from several angles">
+            <source src="assets/onshape-enclosure.mp4" type="video/mp4">
+            <a href="assets/onshape-enclosure.mp4">Download the Onshape recording</a>
+          </video>
+          <figcaption>Rotating the Onshape model to show the display window, sensor holes, USB opening, and back cover.</figcaption>
+        </figure>
+        <div class="two-up">
+          <figure>
+            <img src="assets/printing.jpg" alt="The gravestone enclosure while printing" loading="lazy">
+            <figcaption>The enclosure on the printer bed.</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/gravestone-front.jpg" alt="The finished off-white gravestone with the display off and two round ultrasonic transducers" loading="lazy">
+            <figcaption>The finished gravestone with the screen at rest.</figcaption>
+          </figure>
+        </div>
+        <figure class="enclosure">
+          <img src="assets/gravestone-open.jpg" alt="The removable cover beside the open shell, with the TTGO, sensor and jumper wires inside" loading="lazy">
+          <figcaption>With the cover off, the TTGO sits above the ultrasonic sensor and the jumper wires run inside the shell. <a href="assets/enclosure.png">See the enclosure CAD</a>.</figcaption>
+        </figure>
+        <h3>Switching to direct jumper wires</h3>
+        <p>I initially planned to put a breadboard under the gravestone. During my proposal presentation, Professor Tseng pointed out that I could wire the sensor directly to the ESP32. I decided to use female-to-female jumpers. I didn’t know the lab stocked them, so I spent about half an hour trying to solder two male-to-female wires together. I was unhappy with the result.</p>
+        <p>Later, I saw a message in Tech Support saying the lab had female-to-female jumper wires. Using four direct jumpers made the inside of the enclosure neater and gave me more room to route the wires. That was one of the most important changes I made during the build.</p>
+        <h3>A portrait with more than one greeting</h3>
+        <p>The first version had a cartoon grandfather who always waved. The next used two realistic photographs per gesture, but I could still see it switching between the images. I kept the same grandfather, changed the display to landscape, and used motion interpolation to build five short clips. That made the glance up from the photograph and the movement of the teacup easier to read.</p>
+        <figure class="screen-preview">
+          <video controls playsinline preload="metadata" poster="assets/demo-poster.jpg" aria-label="Five grandfather animation clips as they appear on the ESP32 screen">
+            <source src="assets/screen-preview.mp4" type="video/mp4">
+            <a href="assets/screen-preview.mp4">Download the five-clip screen preview</a>
+          </video>
+          <figcaption>Five short greetings as they appear on the ESP32 screen.</figcaption>
+        </figure>
+      </section>
+
+      <section id="technical">
+        <h2>How the sensor and video work together</h2>
+        <p>The ESP32 sends an ultrasonic trigger pulse on GPIO25 and times the return pulse on GPIO26. It takes two consecutive valid readings at or below 100 mm to wake the screen. While a clip plays, a slightly wider 130 mm range keeps it awake if a hand shifts. Once the clip finishes and the hand has left, the screen goes dark so the next visit can advance to another clip.</p>
+        <p>The part that took the most iteration was getting short motion clips onto the small display without running out of flash or making the program stop measuring distance. The five clips share a collection of 89 JPEG frames in flash. Each clip has a timeline of frame numbers, so held poses reuse the same image. In the code below, elapsed time selects the next frame for an 18 fps timeline. <code>showFrame()</code> skips frames already on screen, decodes a new JPEG into a 240 × 135 buffer, and sends the complete frame to the display.</p>
+        <pre><code>const uint32_t elapsed = now - clipStartedAt;
+const bool finished = elapsed &gt;= kClipDurationMs;
+if (finished &amp;&amp; now - lastHandAt &gt;= kAfterClipMs) {
+  awake = false;
+  digitalWrite(kBacklightPin, LOW);
+} else {
+  const uint8_t frame = finished ? kClipFrameCount - 1
+                                 : elapsed * kVideoFps / 1000;
+  showFrame(frame);
+}</code></pre>
+        <p>Early in the build, the display stayed dark even after a successful upload. The serial monitor printed <code>no valid echo</code>, which told me to check the sensor path first. I had counted the breadboard rows from the wrong starting position for the TTGO. Aligning the jumpers with the board’s actual 3V3, ground, GPIO25, and GPIO26 pins restored the distance readings. I then moved to direct female-to-female jumpers for the enclosure.</p>
+        <figure>
+          <img src="assets/circuit.svg" alt="Wiring diagram connecting sensor VCC, Trig, Echo, and ground to TTGO 3V3, GPIO25, GPIO26, and ground" loading="lazy">
+          <figcaption>The final 3.3 V sensor wiring. <a href="assets/hi-from-heaven-circuit.fzz">Editable Fritzing sketch</a>.</figcaption>
+        </figure>
+      </section>
+
+      <section id="ai">
+        <h2>AI assistance</h2>
+        <p>Tools and models I used:</p>
+        <ul>
+          <li><strong>ChatGPT (GPT-6.2 Sol High)</strong>: I used it to fix wrong ultrasonic sensor readings and to add random playback of the clips.</li>
+          <li><strong>OpenAI Codex</strong>: debugging the wiring and firmware, and converting the clips for the ESP32.</li>
+          <li><strong>OpenAI ImageGen</strong>: the grandfather’s portrait keyframes.</li>
+        </ul>
+        <h3>Prompt examples</h3>
+        <blockquote>“Could you generate 5 differenct grandpa’s video of waving, smiling, nodding, etc. Make the grandpa in a realistic version instead of cartoon version. Every time my hand approached, play a different video.”</blockquote>
+        <blockquote>“My ultrasonic sensor readings are wrong. How do I fix it? Also, how can I make it play a random clip each time a hand comes close?”</blockquote>
+        <p><a href="assets/image-generation-prompt.txt">Read the ImageGen prompt used for the portrait keyframes</a>.</p>
+      </section>
+
+      <section>
+        <h2>Code and build files</h2>
+        <p>The firmware, circuit, and enclosure files are in the <a href="https://github.com/helenamoisme/hi-from-heaven">Hi from Heaven repository on GitHub</a>. See the <a href="#technical">technical section</a> for the circuit diagram and GPIO connections.</p>
+      </section>
+    </article>
+    <footer>Helena Mo · Final project</footer>
+  </main>
+</body>
+</html>

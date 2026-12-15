@@ -1,0 +1,44 @@
+:root {
+  color-scheme: light;
+  --paper: #f7f1e6;
+  --ink: #29201a;
+  --muted: #65584e;
+  --accent: #86402e;
+  --rule: #d8c9ba;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.65 system-ui, sans-serif; }
+main { width: min(100% - 2.5rem, 58rem); margin: 0 auto; }
+nav { min-height: 4.25rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; border-bottom: 1px solid var(--rule); font-size: .92rem; }
+a { color: var(--accent); text-underline-offset: .19em; }
+a:focus-visible, video:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+header { margin: clamp(2.75rem, 8vw, 6rem) 0 2.1rem; }
+h1, h2 { font-family: Georgia, serif; font-weight: 400; line-height: 1.08; }
+h1 { margin: 0; font-size: clamp(3rem, 9vw, 6.25rem); letter-spacing: -.055em; }
+header p { max-width: 36rem; margin: 1.1rem 0 0; font-size: clamp(1.1rem, 3vw, 1.5rem); color: var(--muted); }
+article { width: min(100%, 44rem); margin: 0 auto; }
+section { margin: 3.4rem 0; }
+h2 { font-size: clamp(1.85rem, 5vw, 2.8rem); margin: 0 0 1rem; letter-spacing: -.035em; }
+h3 { font-size: 1.03rem; margin: 1.6rem 0 .35rem; }
+h3 + p { margin-top: 0; }
+figure { margin: 1.5rem 0; }
+video, figure img { display: block; width: 100%; height: auto; }
+.opening, .two-up { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1rem, 4vw, 2rem); }
+.opening { max-width: 43rem; margin-inline: auto; }
+.opening figure, .two-up figure { margin-block: .75rem; }
+.screen video { aspect-ratio: 9 / 16; object-fit: cover; background: #2a211b; }
+.demo-note { margin: .45rem 0 0; color: var(--muted); font-size: .9rem; font-style: italic; }
+.two-up img { aspect-ratio: 4 / 5; object-fit: cover; }
+.inspiration-images img { aspect-ratio: auto; }
+.cad-video video { max-width: 36rem; margin-inline: auto; background: #fff; }
+.enclosure img { max-width: 36rem; margin-inline: auto; }
+figcaption, .references, footer { color: var(--muted); font-size: .9rem; }
+figcaption { margin-top: .6rem; }
+pre { overflow: auto; background: #30241c; color: #f8ead7; padding: 1rem; font: .85rem/1.6 ui-monospace, monospace; }
+blockquote { margin: 1rem 0; padding: .5rem 1rem; border-left: 3px solid var(--accent); }
+footer { border-top: 1px solid var(--rule); padding: 1.2rem 0 2.8rem; }
+@media (max-width: 540px) {
+  .opening { grid-template-columns: 1fr; max-width: 22rem; }
+  .inspiration-images { grid-template-columns: 1fr; }
+}
