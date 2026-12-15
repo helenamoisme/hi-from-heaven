@@ -89,12 +89,12 @@
           <figcaption>With the cover off, the TTGO sits above the ultrasonic sensor and the jumper wires run inside the shell. <a href="assets/enclosure.png">See the enclosure CAD</a>.</figcaption>
         </figure>
         <h3>Switching to direct jumper wires</h3>
-        <p>I initially planned to put a breadboard under the gravestone. During my proposal presentation, Professor Tseng pointed out that I could wire the sensor directly to the ESP32. I decided to use female-to-female jumpers. I didn’t know the lab stocked them, so I spent about half an hour trying to solder two male-to-female wires together. I was unhappy with the result.</p>
+        <p>I initially planned to put a breadboard under the gravestone. During my proposal presentation, Professor Tseng pointed out that I could wire the sensor directly to the ESP32. I decided to use female-to-female jumpers. I didn’t know the lab stocked them, so I spent about half an hour trying to solder two male-to-female wires together. I had trouble with the soldering.</p>
         <p>Later, I saw a message in Tech Support saying the lab had female-to-female jumper wires. Using four direct jumpers made the inside of the enclosure neater and gave me more room to route the wires. That was one of the most important changes I made during the build.</p>
         <h3>A portrait with more than one greeting</h3>
         <p>The first version had a cartoon grandfather who always waved. The next used two realistic photographs per gesture, but I could still see it switching between the images. I kept the same grandfather, changed the display to landscape, and used motion interpolation to build five short clips. That made the glance up from the photograph and the movement of the teacup easier to read.</p>
         <figure class="screen-preview">
-          <video controls playsinline preload="metadata" poster="assets/demo-poster.jpg" aria-label="Five grandfather animation clips as they appear on the ESP32 screen">
+          <video controls playsinline preload="metadata" poster="assets/screen-preview-poster.jpg" aria-label="Five grandfather animation clips as they appear on the ESP32 screen">
             <source src="assets/screen-preview.mp4" type="video/mp4">
             <a href="assets/screen-preview.mp4">Download the five-clip screen preview</a>
           </video>
@@ -127,8 +127,7 @@ if (finished &amp;&amp; now - lastHandAt &gt;= kAfterClipMs) {
         <h2>AI assistance</h2>
         <p>Tools and models I used:</p>
         <ul>
-          <li><strong>ChatGPT (GPT-6.2 Sol High)</strong>: I used it to fix wrong ultrasonic sensor readings and to add random playback of the clips.</li>
-          <li><strong>OpenAI Codex</strong>: debugging the wiring and firmware, and converting the clips for the ESP32.</li>
+          <li><strong>ChatGPT (GPT-6.2 Sol High)</strong> and <strong>OpenAI Codex</strong>: I used them to fix wrong ultrasonic sensor readings, add random playback of the clips, debug the wiring and firmware, and convert the clips for the ESP32.</li>
           <li><strong>OpenAI ImageGen</strong>: the grandfather’s portrait keyframes.</li>
         </ul>
         <h3>Prompt examples</h3>
